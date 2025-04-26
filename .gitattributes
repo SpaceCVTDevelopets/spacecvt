@@ -41,3 +41,4 @@
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.hlsl filter=lfs diff=lfs merge=lfs -text
 *.cginc filter=lfs diff=lfs merge=lfs -text
+*.shadersubgraph filter=lfs diff=lfs merge=lfs -text
