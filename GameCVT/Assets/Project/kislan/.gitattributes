@@ -1,0 +1,4 @@
+azulejo_4P/* filter=lfs diff=lfs merge=lfs -text
+azulejo_5C/* filter=lfs diff=lfs merge=lfs -text
+sala_cvt/* filter=lfs diff=lfs merge=lfs -text
+tudo/cvt/* filter=lfs diff=lfs merge=lfs -text
