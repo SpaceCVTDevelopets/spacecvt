@@ -3,6 +3,9 @@ GameCVT/Assets/RealStarsSkybox/StarSkybox04Named/CubemapStarsNamed.cubemap filte
 GameCVT/Assets/RealStarsSkybox/StarSkybox04/CubemapStars.cubemap filter=lfs diff=lfs merge=lfs -text
 GameCVT/Assets/RealStarsSkybox/StarSkybox04NamedConstell/CubemapStarsNamedConstellations.cubemap filter=lfs diff=lfs merge=lfs -text
 Assets/* filter=lfs diff=lfs merge=lfs -text
+Assets/Project filter=lfs diff=lfs merge=lfs -text
+ProjectSettings/* filter=lfs diff=lfs merge=lfs -text
+Packages/* filter=lfs diff=lfs merge=lfs -text
 .png filter=lfs diff=lfs merge=lfs -text
 .jpg filter=lfs diff=lfs merge=lfs -text
 .jpeg filter=lfs diff=lfs merge=lfs -text
