@@ -70,3 +70,5 @@ Packages/* filter=lfs diff=lfs merge=lfs -text
 *.slnx filter=lfs diff=lfs merge=lfs -text
 /GameCVT/Assets/componetes/dht22_s.fbm/Image_0 filter=lfs diff=lfs merge=lfs -text
 /GameCVT/Assets/componetes/dht22_s.fbm/Image_1 filter=lfs diff=lfs merge=lfs -text
+/GameCVT/Assets/Project/kislan/componetes/dht22_s.fbm/Image_0 filter=lfs diff=lfs merge=lfs -text
+/GameCVT/Assets/Project/kislan/componetes/dht22_s.fbm/Image_1 filter=lfs diff=lfs merge=lfs -text
