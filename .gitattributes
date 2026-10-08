@@ -1,55 +1,131 @@
-# Define o comportamento padrão de texto para evitar divergência de line-endings (CRLF/LF)
-* text=auto eol=lf
+# ==========================================
+# UNITY PROJECT GIT ATTRIBUTES CONFIGURATION
+# Optimized for: Unity 6 + Meta Quest + Git LFS
 
-# Arquivos de código e configurações da Unity (Texto)
-*.cs text
-*.shader text
-*.hlsl text
-*.cginc text
-*.json text
-*.xml text
-*.yml text
-*.yaml text
-*.meta text
-*.unity text
-*.prefab text
-*.asset text
-*.mat text
-*.anim text
-*.controller text
-# Modelos 3D (Git LFS)
+# LINE ENDING NORMALIZATION
+# Auto-detect line endings for text files
+* text=auto eol=lf
+# Force LF for all text files (cross-platform consistency)
+# This prevents CRLF issues on Windows
+*.cs text eol=lf
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.glsl text eol=lf
+*.compute text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+# UNITY TEXT-BASED ASSET FILES
+# (These are YAML, NOT LFS - keep as text)
+# Core Unity scene & prefab files
+*.unity text eol=lf
+*.prefab text eol=lf
+*.scene text eol=lf
+# Unity asset configuration files
+*.asset text eol=lf
+*.mat text eol=lf
+*.material text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.overrideController text eol=lf
+*.mask text eol=lf
+*.guiskin text eol=lf
+*.physicMaterial text eol=lf
+*.physicMaterial2D text eol=lf
+# Visual Effect & Shader Graph (YAML-based)
+*.vfx text eol=lf
+*.shadergraph text eol=lf
+# META FILES (Critical for Unity)
+# Keep as TEXT, NOT LFS
+*.meta text eol=lf
+# GIT LFS CONFIGURATION
+# Use for LARGE BINARY FILES ONLY
+# -------- 3D Models (Git LFS) --------
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.obj filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
-*.cubemap filter=lfs diff=lfs merge=lfs -text
+*.blender filter=lfs diff=lfs merge=lfs -text
 *.dae filter=lfs diff=lfs merge=lfs -text
 *.3ds filter=lfs diff=lfs merge=lfs -text
-# Texturas e Imagens (Git LFS)
+*.max filter=lfs diff=lfs merge=lfs -text
+*.unitypackage filter=lfs diff=lfs merge=lfs -text
+# -------- Textures & Images (Git LFS) --------
 *.png filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.tga filter=lfs diff=lfs merge=lfs -text
+*.tiff filter=lfs diff=lfs merge=lfs -text
+*.tif filter=lfs diff=lfs merge=lfs -text
 *.psd filter=lfs diff=lfs merge=lfs -text
+*.psb filter=lfs diff=lfs merge=lfs -text
 *.exr filter=lfs diff=lfs merge=lfs -text
 *.hdr filter=lfs diff=lfs merge=lfs -text
-*.tif filter=lfs diff=lfs merge=lfs -text
-*.tiff filter=lfs diff=lfs merge=lfs -text
 *.bmp filter=lfs diff=lfs merge=lfs -text
-# Áudio (Git LFS)
+*.jpg.meta filter=lfs diff=lfs merge=lfs -text
+*.png.meta filter=lfs diff=lfs merge=lfs -text
+# -------- Audio (Git LFS) --------
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.mp3 filter=lfs diff=lfs merge=lfs -text
 *.ogg filter=lfs diff=lfs merge=lfs -text
-*.aif filter=lfs diff=lfs merge=lfs -text
 *.aiff filter=lfs diff=lfs merge=lfs -text
-# Fontes - Essencial para TextMeshPro (Git LFS)
+*.aif filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+*.m4a filter=lfs diff=lfs merge=lfs -text
+# -------- Video (Git LFS) --------
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+*.mkv filter=lfs diff=lfs merge=lfs -text
+*.flv filter=lfs diff=lfs merge=lfs -text
+# -------- Fonts (Git LFS) --------
+# Important: Fonts should be in LFS for consistency
 *.ttf filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
 *.dfont filter=lfs diff=lfs merge=lfs -text
-# Bibliotecas e Binários (Git LFS)
+*.fon filter=lfs diff=lfs merge=lfs -text
+# -------- Binary Archives (Git LFS) --------
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+*.7z filter=lfs diff=lfs merge=lfs -text
+*.tar filter=lfs diff=lfs merge=lfs -text
+*.gz filter=lfs diff=lfs merge=lfs -text
+# -------- Binary Libraries (Git LFS) --------
 *.dll filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
 *.dylib filter=lfs diff=lfs merge=lfs -text
-*.zip filter=lfs diff=lfs merge=lfs -text
+*.a filter=lfs diff=lfs merge=lfs -text
+*.lib filter=lfs diff=lfs merge=lfs -text
+*.o filter=lfs diff=lfs merge=lfs -text
+# -------- Java/Android (Git LFS for large files) --------
+*.jar filter=lfs diff=lfs merge=lfs -text
+*.aar filter=lfs diff=lfs merge=lfs -text
+# UNITY YAML MERGE DRIVER
+# Smart merging for Unity-specific files
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.scene merge=unityyamlmerge eol=lf
+*.anim merge=unityyamlmerge eol=lf
+# BINARY FILES (No Merging)
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.psd binary
+*.jpg binary
+*.png binary
+*.gif binary
+*.jar binary
 .png filter=lfs diff=lfs merge=lfs -text
 .jpg filter=lfs diff=lfs merge=lfs -text
 .jpeg filter=lfs diff=lfs merge=lfs -text
@@ -95,6 +171,7 @@
 *.renderTexture filter=lfs diff=lfs merge=lfs -text
 *.lighting filter=lfs diff=lfs merge=lfs -text
 *.flare filter=lfs diff=lfs merge=lfs -text
+*.cubemap filter=lfs diff=lfs merge=lfs -text
 *.mask filter=lfs diff=lfs merge=lfs -text
 *.slnx filter=lfs diff=lfs merge=lfs -text
 /GameCVT/Assets/componetes/dht22_s.fbm/Image_0 filter=lfs diff=lfs merge=lfs -text
